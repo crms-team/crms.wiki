@@ -1,6 +1,6 @@
 # d3-crms
 
-##componentDidMount
+## componentDidMount
 
 In first render, allocate key data, and visual data  to draw visualization. 
 
