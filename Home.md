@@ -1,6 +1,8 @@
-### Hello! This is page about how to get info about our source!
+### Welcome to CRMS wiki!
 
-### Click the link below this text.
+### This page is for anyone who that want to know about CRMS source. 
+
+### Click the link that want you know source below this text.
 
 * Server
 * CRMS
