@@ -1,0 +1,1 @@
+Manager folder is tool as a easier modify data or fetch data.
